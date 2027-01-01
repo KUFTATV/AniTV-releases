@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "generated_at": "2027-01-01T15:58:26Z",
+  "manami_last_update": "2026-07-04",
+  "entries": 17754,
+  "manami_entries": 17308,
+  "fribb_entries": 20997,
+  "overrides": 5,
+  "carried_over": 0,
+  "sha256": "683f6983ba06a21f11cfe582e57a5ee43786264889169910be0175af3f9ce80c",
+  "bytes": 137374,
+  "titles": 20964,
+  "titles_from_anilist": 287,
+  "titles_sha256": "150a34823a26716c2e8f03d8c49d8e2fb8e0f4f21862ab304315f39f1331777f",
+  "titles_bytes": 1061108
+}
